@@ -28,7 +28,7 @@
     "@types/codemirror": "5.60.18",
     "@types/moment": "^2.13.0",
     "@types/node": "^26.6.6",
-    "chokidar": "^6.0.0",
+    "chokidar": "^6.0.1",
     "esbuild": "^0.28.2",
     "obsidian": "^1.14.4",
     "tslib": "^2.9.1",
